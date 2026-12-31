@@ -1,0 +1,13 @@
+node_modules/
+*.log
+.DS_Store
+__pycache__/
+go/astrolabe_engine
+python/out/
+store/*keys.txt
+store/kofi-guide.pdf
+*.db
+
+store/
+publish-prep/
+REPO_ABOUT.txt
